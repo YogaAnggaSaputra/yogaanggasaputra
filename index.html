@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yoga Angga Saputra — Programmer & Trader</title>
+    <meta name="description" content="Personal site of Yoga Angga Saputra — Software Engineer & Trader." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">YAS</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section id="hero" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="badge">Programmer &bull; Trader</span>
+                <h1>Yoga Angga <span class="gradient-text">Saputra</span></h1>
+                <p class="hero-sub">
+                    Building software. Reading charts. Stacking wins.
+                </p>
+                <div class="hero-actions">
+                    <a href="#about" class="btn btn-primary">
+                        <i class="fas fa-arrow-down"></i> Explore
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="fas fa-envelope"></i> Contact
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="avatar-wrapper">
+                    <div class="avatar-ring"></div>
+                    <div class="avatar-placeholder">
+                        <i class="fas fa-user-astronaut"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">About</span>
+                <h2>Who I Am</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon"><i class="fas fa-code"></i></div>
+                    <h3>Software Engineer</h3>
+                    <p>
+                        I build robust applications, automate workflows, and architect
+                        systems that scale. From backend APIs to full-stack web apps —
+                        code is my craft.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Trader</h3>
+                    <p>
+                        Disciplined risk management meets market analysis. Crypto,
+                        forex, stocks — I study the charts and let probability do
+                        the talking.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon"><i class="fas fa-microchip"></i></div>
+                    <h3>Tech Stack</h3>
+                    <p>
+                        TypeScript, Python, Go, React, Docker, PostgreSQL, Redis,
+                        Linux, and a growing collection of tools I build for myself.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Contact</span>
+                <h2>Get In Touch</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="contact-content">
+                <p class="contact-desc">
+                    Let's talk code, charts, or collabs. I'm always open to interesting
+                    conversations and projects.
+                </p>
+                <div class="social-links">
+                    <a href="https://github.com/yogaangga" target="_blank" class="social-link" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/yogaangga" target="_blank" class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://twitter.com/yogaangga" target="_blank" class="social-link" aria-label="Twitter / X">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+                    <a href="mailto:yoga@example.com" class="social-link" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+                <div class="email-box">
+                    <span class="email-label">Email</span>
+                    <a href="mailto:yoga@example.com" class="email-address">yoga@example.com</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Yoga Angga Saputra. Built with <i class="fas fa-heart" style="color:#ef4444;"></i></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
