@@ -1,112 +1,130 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5b8cff,100:a06bff&height=180&section=header&text=Yoga%20Angga%20Saputra&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Quantitative%20Systems%20Developer&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=150&section=header&text=YOGA%20ANGGA%20SAPUTRA&fontSize=34&fontColor=f0b90b&fontAlignY=42&desc=systems%20that%20trade%20while%20i%20sleep&descAlignY=66&descSize=16&descColor=8b949e" width="100%"/>
 
 <a href="https://github.com/YogaAnggaSaputra">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=5B8CFF&center=true&vCenter=true&width=640&lines=Autonomous+Trading+Systems;Rust+%C2%B7+Python+%C2%B7+Android;Real-Time+Market+Infrastructure;Risk+Before+Returns;Building+in+Public" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1100&color=F0B90B&center=true&vCenter=true&width=700&lines=%24+engine+status+%E2%80%94+live%2C+scanning+every+5+seconds;%24+risk+check+%E2%80%94+stop+loss+resting+on-exchange;%24+deploy+%E2%80%94+2-core+vps%2C+zero+ai%2C+fully+deterministic;%24+philosophy+%E2%80%94+risk+before+returns" alt="terminal"/>
 </a>
 
-I build autonomous trading systems, real-time market infrastructure,
-and applications that solve real problems.
-
-[![GitHub followers](https://img.shields.io/github/followers/YogaAnggaSaputra?label=Followers&style=social)](https://github.com/YogaAnggaSaputra)
-[![Profile views](https://komarev.com/ghpvc/?username=YogaAnggaSaputra&color=5b8cff&style=flat&label=Profile+views)](https://github.com/YogaAnggaSaputra)
+[![followers](https://img.shields.io/github/followers/YogaAnggaSaputra?label=followers&style=flat-square&color=f0b90b&labelColor=161b22)](https://github.com/YogaAnggaSaputra)
+[![views](https://komarev.com/ghpvc/?username=YogaAnggaSaputra&color=f0b90b&style=flat-square&label=profile+views)](https://github.com/YogaAnggaSaputra)
 
 </div>
 
----
+I build autonomous trading systems that run unattended on small servers,
+and Android apps for people who need them. Everything below is running
+in production or shipped — no tutorial projects.
 
-## 🚀 Featured Projects
+## Currently running
 
-### 📈 [Trading Engine](https://github.com/YogaAnggaSaputra/trading-engine)
-Fully autonomous predictive quantitative trading engine for Binance Futures,
-written in Rust as a 37-crate modular monolith. Layered decision gates
-(uncertainty, regime-matched strategies, risk/reward), capital-tier-aware
-Kelly sizing, exchange-side SL/TP via the Algo Order API, break-even and
-trailing protection, and a private Tailscale Observatory UI. Runs 24/7
-headless on a 2-core VPS — no AI/ML dependency, fully deterministic.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-`Rust` · `Tokio` · `Axum` · `SQLite` · `React` · `TypeScript`
+### [trading-engine](https://github.com/YogaAnggaSaputra/trading-engine)
 
-### 🤖 [Freqtrade Trading Bot](https://github.com/YogaAnggaSaputra/freqtrade-trading-bot)
-AI-powered trading system built on Freqtrade with a microservice
-architecture: risk gateway with leverage-aware sizing, ML inference,
-regime classification, shadow trading with counterfactual evaluation,
-champion–challenger model promotion, and a full intelligence pipeline.
+Autonomous quantitative engine for Binance Futures, written in Rust as a
+37-crate modular monolith. It scans 500+ pairs every five seconds, gates
+entries through uncertainty, regime-matched strategies, and risk/reward
+checks, sizes positions by capital tier, and parks its stop loss on the
+exchange itself — so protection survives even if the server dies.
 
-`Python` · `Freqtrade` · `Docker` · `PostgreSQL` · `Redis` · `scikit-learn`
+Hardened for a $5 account: maker-limit entries, post-stop-loss cooldown,
+fee-drain guard, private user-data stream reconciliation. Private
+observatory UI over Tailscale, read-only by design.
 
-### 🗣️ [VoiceBoard — AAC Bahasa Indonesia](https://github.com/YogaAnggaSaputra/VoiceBoard-Papan-Komunikasi-AAC-Bahasa-Indonesia)
-Android augmentative and alternative communication (AAC) app that helps
-people with verbal communication difficulties — autism, cerebral palsy,
-Down syndrome, post-stroke aphasia — compose sentences from picture symbols
-and have them spoken aloud with Indonesian text-to-speech.
+`Rust` `Tokio` `Axum` `SQLite` `React` `TypeScript`
 
-`Kotlin` · `Android` · `Text-to-Speech` · `Accessibility`
+</td>
+<td width="50%" valign="top">
 
-### 📱 More Projects
-- **[Convertx](https://github.com/YogaAnggaSaputra/Convertx)** — Android utility app built with Kotlin
-- **[Laundry](https://github.com/YogaAnggaSaputra/Laundry)** — laundry management application (Java/Android)
+### [freqtrade-trading-bot](https://github.com/YogaAnggaSaputra/freqtrade-trading-bot)
 
----
+The system that came before the Rust engine, and the reason it exists.
+Freqtrade core surrounded by microservices: a risk gateway with
+leverage-aware sizing, ML inference, regime classification, shadow
+trading that scores counterfactual exits, and a champion–challenger
+pipeline that only promotes models on evidence.
 
-## 🛠️ Tech Stack
+Its dry-run autopsy — 659 rejected entries traced to a sizing bug —
+is documented in the repo.
 
-**Languages**
+`Python` `Freqtrade` `Docker` `PostgreSQL` `Redis`
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Systems & Infrastructure**
+### [VoiceBoard](https://github.com/YogaAnggaSaputra/VoiceBoard-Papan-Komunikasi-AAC-Bahasa-Indonesia)
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white)
+Augmentative communication board for Android, in Bahasa Indonesia.
+People with autism, cerebral palsy, Down syndrome, or post-stroke
+aphasia compose sentences from picture symbols; the phone speaks them
+aloud. Built because the existing tools didn't speak our language.
 
-**Domains**
+`Kotlin` `Android` `Text-to-Speech` `Accessibility`
 
-![Binance](https://img.shields.io/badge/Binance%20Futures-F0B90B?style=for-the-badge&logo=binance&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+</td>
+<td width="50%" valign="top">
 
----
+### Smaller things
 
-## 📊 GitHub Stats
+**[Convertx](https://github.com/YogaAnggaSaputra/Convertx)** — Android
+utility app in Kotlin.
+
+**[Laundry](https://github.com/YogaAnggaSaputra/Laundry)** — laundry
+management app, Java/Android, downloadable APK.
+
+More experiments live in private repos until they earn their way out.
+
+</td>
+</tr>
+</table>
+
+## How I work
+
+- **Risk is designed first.** Every strategy ships with its kill switch,
+  circuit breakers, and position limits before its entry logic.
+- **Thresholds need receipts.** A gate only moves when funnel counts and
+  simulations say it should — never on a feeling after a red trade.
+- **Small servers, honest engineering.** If it can't run on 2 cores and
+  4 GB of RAM, it's overbuilt.
+- **Deterministic over clever.** The live engine uses no AI/ML at all.
+  Same inputs, same decisions, fully auditable.
+
+## Stack
+
+![Rust](https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=f0b90b)
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=f0b90b)
+![Kotlin](https://img.shields.io/badge/Kotlin-161b22?style=flat-square&logo=kotlin&logoColor=f0b90b)
+![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=f0b90b)
+![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=f0b90b)
+![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=f0b90b)
+![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=f0b90b)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=f0b90b)
+![Redis](https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=f0b90b)
+![SQLite](https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite&logoColor=f0b90b)
+![Tailscale](https://img.shields.io/badge/Tailscale-161b22?style=flat-square&logo=tailscale&logoColor=f0b90b)
+![Android](https://img.shields.io/badge/Android-161b22?style=flat-square&logo=android&logoColor=f0b90b)
+
+## Activity
 
 <div align="center">
 
-![Yoga's GitHub stats](https://github-readme-stats.vercel.app/api?username=YogaAnggaSaputra&show_icons=true&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YogaAnggaSaputra&layout=compact&theme=tokyonight&hide_border=true)
+![stats](https://github-readme-stats.vercel.app/api?username=YogaAnggaSaputra&show_icons=true&theme=github_dark&hide_border=true&title_color=f0b90b&icon_color=f0b90b&text_color=c9d1d9&bg_color=0d1117)
+![languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YogaAnggaSaputra&layout=compact&theme=github_dark&hide_border=true&title_color=f0b90b&text_color=c9d1d9&bg_color=0d1117)
 
-![GitHub streak](https://streak-stats.demolab.com?user=YogaAnggaSaputra&theme=tokyonight&hide_border=true)
+![streak](https://streak-stats.demolab.com?user=YogaAnggaSaputra&theme=github-dark-blue&hide_border=true&background=0d1117&ring=f0b90b&fire=f0b90b&currStreakLabel=f0b90b)
 
-![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=YogaAnggaSaputra&theme=tokyo-night&hide_border=true&area=true)
+![contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=YogaAnggaSaputra&theme=github-compact&hide_border=true&area=true&bg_color=0d1117&color=f0b90b&line=f0b90b&point=ffffff)
 
 </div>
 
----
-
-## 💡 What I Care About
-
-- **Systems that run themselves** — deterministic, auditable, self-healing
-  infrastructure over manual intervention
-- **Risk before returns** — every strategy ships with its kill switch,
-  circuit breakers, and position limits designed first
-- **Data over intuition** — threshold changes are justified by funnel
-  counts and simulations, not gut feeling
-- **Technology that helps people** — from trading infrastructure to
-  communication aids for those who need them most
-
 <div align="center">
 
-*Based in Indonesia 🇮🇩 · Building in public*
+`Indonesia` · `building in public` · `the engine is probably scanning right now`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a06bff,100:5b8cff&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&section=footer" width="100%"/>
 
 </div>
