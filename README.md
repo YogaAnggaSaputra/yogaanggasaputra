@@ -1,8 +1,10 @@
 <div align="center">
 
-# Hi, I'm Yoga Angga Saputra 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5b8cff,100:a06bff&height=180&section=header&text=Yoga%20Angga%20Saputra&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Quantitative%20Systems%20Developer&descAlignY=58&descSize=18" width="100%"/>
 
-**Quantitative systems developer · Rust & Python · Android**
+<a href="https://github.com/YogaAnggaSaputra">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=5B8CFF&center=true&vCenter=true&width=640&lines=Autonomous+Trading+Systems;Rust+%C2%B7+Python+%C2%B7+Android;Real-Time+Market+Infrastructure;Risk+Before+Returns;Building+in+Public" alt="Typing SVG"/>
+</a>
 
 I build autonomous trading systems, real-time market infrastructure,
 and applications that solve real problems.
@@ -84,6 +86,8 @@ and have them spoken aloud with Indonesian text-to-speech.
 
 ![GitHub streak](https://streak-stats.demolab.com?user=YogaAnggaSaputra&theme=tokyonight&hide_border=true)
 
+![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=YogaAnggaSaputra&theme=tokyo-night&hide_border=true&area=true)
+
 </div>
 
 ---
@@ -102,5 +106,7 @@ and have them spoken aloud with Indonesian text-to-speech.
 <div align="center">
 
 *Based in Indonesia 🇮🇩 · Building in public*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a06bff,100:5b8cff&height=110&section=footer" width="100%"/>
 
 </div>
