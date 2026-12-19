@@ -54,6 +54,23 @@ is documented in the repo.
 </td>
 </tr>
 <tr>
+<td colspan="2" valign="top">
+
+### [forex-engine](https://github.com/YogaAnggaSaputra/forex-engine)
+
+The crypto engine's sibling, pointed at the seven majors. A Rust daemon
+does the thinking — regime, currency strength, risk-first sizing at 1%
+per trade with a 3% daily drawdown cap — while a thin MQL5 bridge EA
+inside MetaTrader 5 only carries data and orders over a local socket.
+Running beside the crypto engine on the same 2-core VPS, against an
+Exness demo account, with its own read-only Meridian dashboard over
+Tailscale. Seven majors, one meridian.
+
+`Rust` `MQL5` `MetaTrader 5` `Exness` `SQLite` `Tailscale`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [VoiceBoard](https://github.com/YogaAnggaSaputra/VoiceBoard-Papan-Komunikasi-AAC-Bahasa-Indonesia)
